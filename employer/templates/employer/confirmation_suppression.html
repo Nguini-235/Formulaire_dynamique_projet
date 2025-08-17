@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="POST" class="space-y-4 nflex flex-col">
+{% csrf_token %}
+<span class="text-center">Est sur de vouloir supprimer cette fiche <strong>{{employer.nom}}</strong></span>
+<a href="{% url 'ajouter_employer' %}" class="btn btn-primary w-full" >Annuler</a>
+<button type="submit" class="btn btn-error">Enregistrer</button>
+</form>
+{% endblock %}
+
